@@ -31,20 +31,25 @@ CDP 原生操作（Tier 2，真实浏览器事件）
 
 环境要求：DeepSeek Harness Desktop `0.3.0-rc.1`、Node.js >= 20。本插件为纯 JS 且零依赖，无需构建步骤。
 
-### 方式一：DSH 图形界面直接从 GitHub 安装（推荐）
+### 方式一：DSH 图形界面直接安装（推荐）
 
 1. 打开 DSH 左侧栏 **插件** → **添加插件**。
-2. 填入仓库地址：
+2. 直接输入包名（npm）：
+   ```text
+   dsh-inner-browser-agent
+   ```
+   或输入 GitHub 仓库地址：
    ```text
    github:shaobo0123/dsh-inner-browser-agent
    ```
-   > 如需锁定某个提交，可加 `#<commit>`，例如 `github:shaobo0123/dsh-inner-browser-agent#main`。
 3. 点击 **安装**，再选择 **立即启用**。
 4. **新开一个会话**即可使用（插件通过 `ToolDefinition.guidance` 自动告知模型可用工具与操作策略）。
 
 ### 方式二：命令行安装
 
 ```bash
+dsh plugin --profile desktop add dsh-inner-browser-agent
+# 或从 GitHub 安装：
 dsh plugin --profile desktop add github:shaobo0123/dsh-inner-browser-agent
 ```
 

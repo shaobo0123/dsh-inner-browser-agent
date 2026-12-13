@@ -25,7 +25,21 @@
   "scripts": {
     "test": "node test.mjs"
   },
-  "repository": "github:shaobo0123/dsh-inner-browser-agent",
+  "keywords": [
+    "deepseek-harness",
+    "dsh-plugin",
+    "browser",
+    "cdp",
+    "computer-use"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/shaobo0123/dsh-inner-browser-agent.git"
+  },
+  "homepage": "https://github.com/shaobo0123/dsh-inner-browser-agent#readme",
+  "bugs": {
+    "url": "https://github.com/shaobo0123/dsh-inner-browser-agent/issues"
+  },
   "license": "MIT",
   "dsh": {
     "bundle": {
