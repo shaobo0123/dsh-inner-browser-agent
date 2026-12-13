@@ -1,0 +1,42 @@
+{
+  "name": "dsh-inner-browser-agent",
+  "version": "0.1.0",
+  "description": "Drive the built-in right-sidebar browser of DeepSeek Harness Desktop with a 3-tier JS -> CDP -> Computer Use strategy.",
+  "type": "module",
+  "main": "./index.js",
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./cordis.patch.yml": "./cordis.patch.yml",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "index.js",
+    "client.js",
+    "cdp.js",
+    "cordis.patch.yml",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=20",
+    "dsh": "^0.3.0-rc.1"
+  },
+  "scripts": {
+    "test": "node test.mjs"
+  },
+  "repository": "github:shaobo0123/dsh-inner-browser-agent",
+  "license": "MIT",
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "inject": [
+        "@deepseek-ai/dsh-client-ui-sidebar-right",
+        "@deepseek-ai/dsh-client-ui-sidebar-browser"
+      ]
+    }
+  }
+}
